@@ -47,9 +47,9 @@ https://raw.githubusercontent.com/lyvex0/secret_account_switcher/main/extera-plu
 https://raw.githubusercontent.com/lyvex0/secret_account_switcher/main/plugins/secret_account_switcher/secret_account_switcher.plugin
 ```
 
-**Требования:** AyuGram на базе exteraGram с поддержкой Python-плагинов (Python 3.11, Xposed-хуки) и классом `org.telegram.ui.Adapters.DrawerLayoutAdapter`.
+**Требования:** AyuGram на базе exteraGram с поддержкой Python-плагинов (Python 3.11, Xposed-хуки) и классом `org.telegram.ui.Adapters.DrawerLayoutAdapter`. Плагин использует только API, доступные в SDK `1.4.6.4` (`find_class`, `get_private_field`, `set_private_field`, `hook_all_methods`), без `get_method`/`get_field` из более новых сборок SDK.
 
-**Автор:** [@vibe_coder](https://t.me/vibe_coder) · версия `1.0.0`
+**Автор:** [@vibe_coder](https://t.me/vibe_coder) · версия `1.0.1`
 
 ## Структура репозитория
 

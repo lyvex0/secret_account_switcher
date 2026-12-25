@@ -10,7 +10,7 @@
       "name": "Secret Account",
       "description": "Скрывает дополнительные аккаунты из шторки и переключает их по секретной фразе",
       "author": "@vibe_coder",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "exteraPlugins/1",
       "category": [
         "tools",
@@ -18,9 +18,9 @@
       ],
       "file": "plugins/secret_account_switcher/secret_account_switcher.plugin",
       "download_url": "https://raw.githubusercontent.com/lyvex0/secret_account_switcher/main/plugins/secret_account_switcher/secret_account_switcher.plugin",
-      "sha256": "a958df62d08fd705ef6da0466c5511fd67f413ccd1871c4471303b3b6c7842e2",
-      "size": 19910,
-      "updated_at": "2026-12-25T22:10:10Z"
+      "sha256": "a916062e28f61c68894443c33e2d669c5bede74b0fdb997e48b826f4ab1ddf6c",
+      "size": 19728,
+      "updated_at": "2026-12-25T22:18:44Z"
     }
   ]
 }
